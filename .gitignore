@@ -1,0 +1,7 @@
+captures/
+recordings/
+*.local.json
+node_modules/
+.DS_Store
+android/build/
+.keyboard-state/
